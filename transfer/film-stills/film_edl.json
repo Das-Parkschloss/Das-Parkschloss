@@ -1,0 +1,22 @@
+[
+ ["65", 2.0, 12.0, "aussen", "Fassade, Ankunft"],
+ ["65", 18.0, 8.0, "aussen", "Portal und Holztuer"],
+ ["65", 30.0, 8.0, "haus", "Eingang, Kronleuchter, Treppe"],
+ ["65", 72.0, 8.5, "haus", "Halle, Michelangelo"],
+ ["65", 123.0, 8.0, "haus", "Engel an der Decke"],
+ ["65", 140.0, 6.5, "warm", "Hinunter, roter Tuell"],
+ ["65", 167.0, 7.0, "warm", "Ruheraum am Fenster"],
+ ["65", 186.0, 7.0, "warm", "Sauna"],
+ ["65", 209.0, 7.5, "pool", "Whirlpool"],
+ ["66", 1.0, 7.0, "aussen", "Garten"],
+ ["67", 0.5, 6.0, "nacht", "Flur in die Nacht"],
+ ["65", 44.0, 12.0, "nacht", "Lounge mit Kronleuchter"],
+ ["67", 56.0, 7.0, "rot", "Rotes Zimmer"],
+ ["68", 2.0, 7.5, "treppe", "Treppe mit rotem Tuell"],
+ ["68", 20.0, 11.0, "treppe", "Gemalter Himmel"],
+ ["68", 142.0, 13.0, "sterne", "Sternenzimmer"],
+ ["68", 262.0, 9.0, "kerzen", "Wanne mit Lichtern"],
+ ["68", 284.0, 7.0, "kerzen", "Kerzen am Spiegel"],
+ ["68", 296.0, 7.0, "sterne", "Wolkenhimmel mit Lichtern"],
+ ["68", 192.0, 9.0, "treppe", "Bogenfenster, Ende"]
+]
