@@ -2,7 +2,9 @@
 """Beta 9: renders the 4 chapter masters from Marko's Osmo clips (graded, 1920x1080, 24 fps).
 Runs on Marko's Mac. Only reads the originals, writes to OUT."""
 import subprocess, sys, os
-SRC = os.path.expanduser(sys.argv[1] if len(sys.argv) > 1 else "/Volumes/Untitled/DCIM/DJI_001")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from kino import LOOKCHAIN
+SRC = os.path.expanduser(sys.argv[1] if len(sys.argv) > 1 else "~/PROGRAMS/parkschloss/footage/2026-12-22_rundgang/originals")
 OUT = os.path.expanduser(sys.argv[2] if len(sys.argv) > 2 else "~/PROGRAMS/parkschloss/footage/2026-12-22_rundgang/masters")
 FF = os.path.expanduser("~/.local/bin/ffmpeg")
 CLIP = {"65": "DJI_20261222115050_0565_D.MP4", "66": None, "67": "DJI_20261222115547_0567_D.MP4", "68": None}
@@ -35,13 +37,13 @@ for name in only:
         cmd += ["-hwaccel", "videotoolbox", "-ss", str(ss), "-t", str(d), "-i", os.path.join(SRC, CLIP[c])]
     fc, t = [], 0.0
     for i, (_, _, d, look) in enumerate(shots):
-        fc.append(f"[{i}:v]fps=24,scale=1920:1080:flags=lanczos,hqdn3d=4:3:5:5,format=gbrp16le,{LOOK[look]},vignette=PI/5,format=yuv420p,setpts=PTS-STARTPTS,fps=24,settb=1/24,setsar=1[v{i}]")
+        fc.append(f"[{i}:v]fps=24,scale=1920:1080:flags=lanczos,hqdn3d=4:3:5:5,{LOOKCHAIN(look, f'k{i}', grain=False)},format=yuv420p,setpts=PTS-STARTPTS,fps=24,settb=1/24,setsar=1[v{i}]")
     last = "v0"; t = shots[0][2]
     for i in range(1, len(shots)):
         off = t - XF
         fc.append(f"[{last}][v{i}]xfade=transition=fade:duration={XF}:offset={off:.3f}[x{i}]")
         last = f"x{i}"; t = off + shots[i][2]
-    cmd += ["-filter_complex", ";".join(fc), "-map", f"[{last}]", "-an", "-c:v", "libx264", "-preset", "slow", "-crf", "15", "-pix_fmt", "yuv420p", "-movflags", "+faststart", os.path.join(OUT, f"{name}_master.mp4")]
+    cmd += ["-filter_complex", ";".join(fc), "-map", f"[{last}]", "-an", "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", "-movflags", "+faststart", os.path.join(OUT, f"{name}_master.mp4")]
     print("render", name, f"{t:.1f}s", flush=True)
     subprocess.run(cmd, check=True)
 print("FERTIG", flush=True)
