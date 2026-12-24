@@ -1,0 +1,119 @@
+frame= 4986 fps=0.6 q=-0.0 Lsize= 1222193KiB time=00:02:46.29 bitrate=60205.9kbits/s speed=0.0205x    
+frame= 4986 fps=0.6 q=-0.0 Lsize= 1221618KiB time=00:02:46.29 bitrate=60177.5kbits/s speed=0.0203x    
+frame= 4984 fps=0.6 q=-0.0 Lsize= 1220566KiB time=00:02:46.23 bitrate=60149.9kbits/s speed=0.0202x    
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/markokuseta/PROGRAMS/parkschloss/footage/2026-12-22_rundgang/film-arbeit/c-plus-farbe/parkschloss_0568_c-plus-farbe_4K.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2mp41
+    encoder         : Lavf61.1.100
+  Duration: 00:08:18.97, start: 0.000000, bitrate: 60450 kb/s
+  Stream #0:0[0x1](und): Video: hevc (Main 10) (hvc1 / 0x31637668), yuv420p10le(tv, bt709, progressive), 3840x2160, 60159 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.3.100 hevc_videotoolbox
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 285 kb/s (default)
+      Metadata:
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+At least one output file must be specified
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x151e077f0] stream 0, timescale not set
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/markokuseta/PROGRAMS/parkschloss/footage/2026-12-22_rundgang/originals/DJI_20261222121225_0568_D.MP4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2mp41
+    creation_time   : 2026-12-22T11:12:25.000000Z
+    encoder         : DJI OsmoPocket3
+    timecode        : 05:40:20;08
+  Duration: 00:08:19.05, start: 0.000000, bitrate: 82690 kb/s
+  Stream #0:0[0x1](und): Video: hevc (Main 10) (hvc1 / 0x31637668), yuv420p10le(tv, bt709), 3840x2160, 79929 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)
+      Metadata:
+        creation_time   : 2026-12-22T11:12:25.000000Z
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        timecode        : 05:40:20;08
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 285 kb/s (default)
+      Metadata:
+        creation_time   : 2026-12-22T11:12:25.000000Z
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+  Stream #0:2[0x3](und): Data: none (djmd / 0x646D6A64), 13 kb/s
+      Metadata:
+        creation_time   : 2026-12-22T11:12:25.000000Z
+        handler_name    : DJI meta
+  Stream #0:3[0x4](und): Data: none (dbgi / 0x69676264), 2434 kb/s
+      Metadata:
+        creation_time   : 2026-12-22T11:12:25.000000Z
+        handler_name    : DJI dbgi
+  Stream #0:4[0x6](und): Data: none (tmcd / 0x64636D74)
+      Metadata:
+        creation_time   : 2026-12-22T11:12:25.000000Z
+        handler_name    : TimeCodeHandler
+        timecode        : 05:40:20;08
+  Stream #0:5[0x0]: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1280x720 [SAR 1:1 DAR 16:9], 90k tbr, 90k tbn (attached pic)
+At least one output file must be specified
+size=N/A time=00:03:20.73 bitrate=N/A speed= 398x    size=N/A time=00:06:36.72 bitrate=N/A speed= 395x    size=N/A time=00:08:18.96 bitrate=N/A speed= 387x    
+total 1120712
+drwxr-xr-x  61 markokuseta  wheel      1952 Dec 25 00:04 .
+drwxr-xr-x  23 markokuseta  wheel       736 Dec 24 23:53 ..
+-rw-r--r--@  1 markokuseta  wheel     32575 Dec 24 23:53 g_125.jpg
+-rw-r--r--@  1 markokuseta  wheel     42710 Dec 24 23:53 g_155.jpg
+-rw-r--r--@  1 markokuseta  wheel     22440 Dec 24 23:53 g_185.jpg
+-rw-r--r--@  1 markokuseta  wheel     27479 Dec 24 23:53 g_215.jpg
+-rw-r--r--@  1 markokuseta  wheel     31670 Dec 24 23:53 g_245.jpg
+-rw-r--r--@  1 markokuseta  wheel     34607 Dec 24 23:53 g_275.jpg
+-rw-r--r--@  1 markokuseta  wheel     24858 Dec 24 23:53 g_305.jpg
+-rw-r--r--@  1 markokuseta  wheel     38395 Dec 24 23:54 g_335.jpg
+-rw-r--r--@  1 markokuseta  wheel     20663 Dec 24 23:53 g_35.jpg
+-rw-r--r--@  1 markokuseta  wheel     40613 Dec 24 23:54 g_365.jpg
+-rw-r--r--@  1 markokuseta  wheel     29153 Dec 24 23:54 g_395.jpg
+-rw-r--r--@  1 markokuseta  wheel     45402 Dec 24 23:54 g_425.jpg
+-rw-r--r--@  1 markokuseta  wheel     60348 Dec 24 23:54 g_455.jpg
+-rw-r--r--@  1 markokuseta  wheel     23611 Dec 24 23:54 g_485.jpg
+-rw-r--r--@  1 markokuseta  wheel     40280 Dec 24 23:53 g_5.jpg
+-rw-r--r--@  1 markokuseta  wheel     19120 Dec 24 23:53 g_65.jpg
+-rw-r--r--@  1 markokuseta  wheel     30921 Dec 24 23:53 g_95.jpg
+-rw-r--r--   1 markokuseta  wheel      3233 Dec 24 23:53 info.txt
+-rw-r--r--@  1 markokuseta  wheel     21386 Dec 24 23:53 o_125.jpg
+-rw-r--r--@  1 markokuseta  wheel     29133 Dec 24 23:53 o_155.jpg
+-rw-r--r--@  1 markokuseta  wheel     12752 Dec 24 23:53 o_185.jpg
+-rw-r--r--@  1 markokuseta  wheel     22176 Dec 24 23:53 o_215.jpg
+-rw-r--r--@  1 markokuseta  wheel     21316 Dec 24 23:53 o_245.jpg
+-rw-r--r--@  1 markokuseta  wheel     22201 Dec 24 23:53 o_275.jpg
+-rw-r--r--@  1 markokuseta  wheel     18833 Dec 24 23:53 o_305.jpg
+-rw-r--r--@  1 markokuseta  wheel     26701 Dec 24 23:54 o_335.jpg
+-rw-r--r--@  1 markokuseta  wheel     12112 Dec 24 23:53 o_35.jpg
+-rw-r--r--@  1 markokuseta  wheel     27198 Dec 24 23:54 o_365.jpg
+-rw-r--r--@  1 markokuseta  wheel     18965 Dec 24 23:54 o_395.jpg
+-rw-r--r--@  1 markokuseta  wheel     23721 Dec 24 23:54 o_425.jpg
+-rw-r--r--@  1 markokuseta  wheel     35795 Dec 24 23:54 o_455.jpg
+-rw-r--r--@  1 markokuseta  wheel     11979 Dec 24 23:54 o_485.jpg
+-rw-r--r--@  1 markokuseta  wheel     23001 Dec 24 23:53 o_5.jpg
+-rw-r--r--@  1 markokuseta  wheel     11358 Dec 24 23:53 o_65.jpg
+-rw-r--r--@  1 markokuseta  wheel     24680 Dec 24 23:53 o_95.jpg
+-rw-r--r--@  1 markokuseta  wheel  80216743 Dec 25 00:04 part_00.mp4
+-rw-r--r--@  1 markokuseta  wheel  80592119 Dec 25 00:04 part_01.mp4
+-rw-r--r--@  1 markokuseta  wheel  80195723 Dec 25 00:04 part_02.mp4
+-rw-r--r--@  1 markokuseta  wheel  79952758 Dec 25 00:04 part_03.mp4
+-rw-r--r--@  1 markokuseta  wheel  80174887 Dec 25 00:04 part_04.mp4
+-rw-r--r--@  1 markokuseta  wheel  80342918 Dec 25 00:04 part_05.mp4
+-rw-r--r--@  1 markokuseta  wheel  82014818 Dec 25 00:04 part_06.mp4
+-rw-r--r--@  1 markokuseta  wheel   9006734 Dec 25 00:04 part_07.mp4
+-rw-r--r--@  1 markokuseta  wheel     18035 Dec 24 23:54 seam_g_4984.jpg
+-rw-r--r--@  1 markokuseta  wheel     18019 Dec 24 23:54 seam_g_4985.jpg
+-rw-r--r--@  1 markokuseta  wheel     17895 Dec 24 23:54 seam_g_4986.jpg
+-rw-r--r--@  1 markokuseta  wheel     17755 Dec 24 23:54 seam_g_4987.jpg
+-rw-r--r--@  1 markokuseta  wheel     21434 Dec 24 23:54 seam_g_9970.jpg
+-rw-r--r--@  1 markokuseta  wheel     21405 Dec 24 23:54 seam_g_9971.jpg
+-rw-r--r--@  1 markokuseta  wheel     21464 Dec 24 23:54 seam_g_9972.jpg
+-rw-r--r--@  1 markokuseta  wheel     21435 Dec 24 23:54 seam_g_9973.jpg
+-rw-r--r--@  1 markokuseta  wheel     12033 Dec 24 23:54 seam_o_4984.jpg
+-rw-r--r--@  1 markokuseta  wheel     11953 Dec 24 23:54 seam_o_4985.jpg
+-rw-r--r--@  1 markokuseta  wheel     11882 Dec 24 23:54 seam_o_4986.jpg
+-rw-r--r--@  1 markokuseta  wheel     11852 Dec 24 23:54 seam_o_4987.jpg
+-rw-r--r--@  1 markokuseta  wheel     13049 Dec 24 23:54 seam_o_9970.jpg
+-rw-r--r--@  1 markokuseta  wheel     13046 Dec 24 23:54 seam_o_9971.jpg
+-rw-r--r--@  1 markokuseta  wheel     13106 Dec 24 23:54 seam_o_9972.jpg
+-rw-r--r--@  1 markokuseta  wheel     13060 Dec 24 23:54 seam_o_9973.jpg
