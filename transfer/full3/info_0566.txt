@@ -1,0 +1,6 @@
+  Duration: 00:00:11.11, start: 0.000000, bitrate: 62898 kb/s
+  Stream #0:0[0x1](und): Video: hevc (Main 10) (hvc1 / 0x31637668), yuv420p10le(tv, bt709, progressive), 3840x2160, 62606 kb/s, 30.15 fps, 29.97 tbr, 30k tbn (default)
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 285 kb/s (default)
+frame=  112 fps=0.4 q=-0.0 Lsize=   28406KiB time=00:00:03.67 bitrate=63401.2kbits/s speed=0.0133x    
+frame=  112 fps=0.4 q=-0.0 Lsize=   28388KiB time=00:00:03.67 bitrate=63361.4kbits/s speed=0.0127x    
+frame=  111 fps=0.4 q=-0.0 Lsize=   28126KiB time=00:00:03.63 bitrate=63352.5kbits/s speed=0.0126x    
